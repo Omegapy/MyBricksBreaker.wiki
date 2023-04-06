@@ -140,7 +140,7 @@ private:
 
     /*------------------------------------------------------
 
-        Launches the ball
+        Aiming and Launching the ball
 
      -------------------------------------------------------*/
     void launchBall();
