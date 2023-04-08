@@ -15,7 +15,6 @@
 	// Bricks
 	vector<int> brickType;
 	vector<Brick> bricks;
-	//bool is_sound = true;
        
        /*---------------------------------------------------
 
